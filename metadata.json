@@ -1,0 +1,7 @@
+{
+  "name": "Surprise Gift Cam",
+  "description": "A cute surprise application that captures reactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
